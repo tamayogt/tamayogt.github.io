@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gale Tamayo | Computer Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GT.</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">☀️</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Gale Tamayo</span></h1>
+      <p>BS Computer Engineering student building embedded hardware systems, object-oriented software, and secure networks.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p class="about-text">
+      I am a Computer Engineering undergraduate focused on bridging hardware and software. 
+      Whether I'm wiring up Arduino sensors, writing Java applications, or diving into 
+      cybersecurity and threat intelligence, I enjoy solving practical problems with clean code and reliable circuits.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Featured Projects</h2>
+    <div class="project-grid">
+
+      <div class="card">
+        <h3>Smart Plant Monitoring System</h3>
+        <p class="tech-stack">Arduino • C++ • Soil Moisture Sensor • I2C LCD</p>
+        <p>An automated monitoring system that tracks soil hydration levels, displays real-time status on an LCD, and triggers audio alerts via DFPlayer Mini when soil gets dry.</p>
+        <a href="https://github.com/YOUR_USERNAME/smart-plant-monitor" target="_blank" class="card-link">View on GitHub →</a>
+      </div>
+
+      <div class="card">
+        <h3>Object-Oriented POS System</h3>
+        <p class="tech-stack">Java • OOP</p>
+        <p>A modular Point-of-Sale desktop application built with object-oriented principles, managing inventory and checkout workflows across electronics, groceries, and beverages.</p>
+        <a href="https://github.com/YOUR_USERNAME/java-pos-system" target="_blank" class="card-link">View on GitHub →</a>
+      </div>
+
+      <div class="card">
+        <h3>Networking & Cybersecurity Labs</h3>
+        <p class="tech-stack">Cisco Networking • Threat Intelligence • Python</p>
+        <p>Collection of scripts, packet tracer topologies, and lab notes from Cisco Networking Academy and cybersecurity threat intelligence training.</p>
+        <a href="https://github.com/YOUR_USERNAME/networking-labs" target="_blank" class="card-link">View on GitHub →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2>Skills & Certifications</h2>
+    <div class="skills-container">
+      <div class="skill-group">
+        <h3>Languages & Software</h3>
+        <ul>
+          <li>C++ (Arduino)</li>
+          <li>Java (OOP)</li>
+          <li>Python</li>
+          <li>JavaScript, HTML & CSS</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Hardware & Security</h3>
+        <ul>
+          <li>Microcontrollers & Sensors</li>
+          <li>Cisco Networking Essentials</li>
+          <li>Digital Threat Intelligence</li>
+          <li>Personal & Operational Security</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact</h2>
+    <p>Open for OJT, collaborations, and entry-level engineering opportunities.</p>
+    <div class="contact-links">
+      <a href="mailto:your.email@example.com" class="btn primary">Email Me</a>
+      <a href="https://github.com/YOUR_USERNAME" target="_blank" class="btn secondary">GitHub</a>
+      <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" class="btn secondary">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Gale Tamayo. Hosted on GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
